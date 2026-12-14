@@ -1,0 +1,35 @@
+{
+  "id": "mczmaestro",
+  "name": "MCZ Maestro+",
+  "pluginVersion": "1.0.0",
+  "description": {
+    "fr_FR": "Pilotage et suivi des poêles à granulés MCZ Maestro+ via le cloud MCZ : consigne, modes, allumage/arrêt, StartStop, programmateur, températures T1/T2 et synchronisation de l'heure.",
+    "en_US": "Monitoring and control of MCZ Maestro+ pellet stoves through the MCZ cloud: setpoint, modes, on/off, StartStop, weekly timer, T1/T2 temperatures and clock synchronisation."
+  },
+  "licence": "GPL-3.0-or-later",
+  "author": "MonsieurFlal (avec Copilot en co-auteur)",
+  "require": "4.4",
+  "os": {
+    "min": 11,
+    "max": 13.99
+  },
+  "category": "energy",
+  "hasDependency": false,
+  "hasOwnDeamon": false,
+  "changelog": "https://monsieurflal.github.io/jeedom_docs/plugin-mcz_maestro_plus/#language#/changelog",
+  "changelog_beta": "https://monsieurflal.github.io/jeedom_docs/plugin-mcz_maestro_plus/#language#/changelog_beta",
+  "documentation": "https://monsieurflal.github.io/jeedom_docs/plugin-mcz_maestro_plus/#language#/",
+  "documentation_beta": "https://monsieurflal.github.io/jeedom_docs/plugin-mcz_maestro_plus/#language#/",
+  "language": [
+    "fr_FR",
+    "en_US"
+  ],
+  "compatibility": [
+    "smart",
+    "luna",
+    "atlas",
+    "rpi",
+    "docker",
+    "diy"
+  ]
+}

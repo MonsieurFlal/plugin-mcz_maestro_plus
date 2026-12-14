@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect x="2" y="2" width="124" height="124" rx="18" fill="#29343e"/>
+  <rect x="2.5" y="2.5" width="123" height="123" rx="17.5" fill="none" stroke="#43515e"/>
+
+  <text x="64" y="21" fill="#f3f5f6" font-family="Arial, Helvetica, sans-serif"
+        font-size="16" font-weight="800" letter-spacing="2" text-anchor="middle">MCZ</text>
+
+  <path d="M50 30h28v8H50z" fill="#b9c3cb"/>
+  <path d="M47 29h34v4H47z" fill="#eef1f2"/>
+  <rect x="35" y="37" width="58" height="67" rx="6" fill="#e8ecee"/>
+  <path d="M39 42h50v55H39z" fill="#cbd3d9"/>
+  <rect x="44" y="47" width="40" height="39" rx="3" fill="#34414b"/>
+  <rect x="48" y="51" width="32" height="31" rx="2" fill="#1e2932"/>
+  <path d="M63 77c-8-7-2-12 0-19 1 4 5 6 5 10 3-3 3-6 2-9 7 8 7 17-1 20-2 1-4 1-6-2z"
+        fill="#f47b32"/>
+  <path d="M64 78c-4-4-1-7 1-11 0 3 3 4 3 7 2-2 2-4 2-5 3 5 2 9-2 11-2 0-3-1-4-2z"
+        fill="#ffd45b"/>
+  <path d="M51 90h26" stroke="#65737d" stroke-width="2" stroke-linecap="round"/>
+  <path d="M55 92v4m9-4v4m9-4v4" stroke="#71808a" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="31" y="104" width="66" height="5" rx="2" fill="#dbe0e3"/>
+  <path d="M39 109v3m50-3v3" stroke="#c3ccd2" stroke-width="3" stroke-linecap="round"/>
+
+  <text x="64" y="123" fill="#f3f5f6" font-family="Arial, Helvetica, sans-serif"
+        font-size="9" font-weight="700" letter-spacing="1.1" text-anchor="middle">
+    MAESTRO<tspan fill="#ffb24f">+</tspan>
+  </text>
+</svg>
