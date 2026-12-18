@@ -79,6 +79,7 @@ d'habitude. Une commande ajoutée à la main n'est jamais supprimée par Synchro
 - Activez le log en **debug** (Analyse → Logs → `mczmaestro`).
 - *HTTP 400/401/403* : vérifiez e-mail et mot de passe.
 - Une commande absente : relancez **Synchroniser**.
+- La tuile **Offre-moi un café** sur la page du plugin permet de soutenir son auteur via PayPal (2 €).
 - Le bouton **Exporter le modèle** (page du plugin) produit un JSON anonymisé
   utile pour signaler un problème avec un autre modèle de poêle.
 

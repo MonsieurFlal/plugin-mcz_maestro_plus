@@ -23,6 +23,10 @@ $eqLogics = eqLogic::byType($plugin->getId());
             <div class="cursor eqLogicAction logoSecondary" data-action="gotoPluginConf">
                 <i class="fas fa-wrench"></i><br><span>{{Configuration}}</span>
             </div>
+            <div class="cursor tooltips" id="bt_mczmaestroDonate" role="link" tabindex="0"
+                 title="{{Le plugin est gratuit : si vous l’appréciez, vous pouvez offrir un café à son auteur via PayPal. Pensez à préciser le nom du plugin dans la note du paiement.}}">
+                <i class="fab fa-paypal"></i><br><span>{{Offre-moi un café}}</span>
+            </div>
         </div>
         <div id="mczmaestroSyncResult" class="alert" role="status" style="display:none;"></div>
         <textarea id="mczmaestroModelDump" class="form-control" rows="15" readonly style="display:none;font-family:monospace;"></textarea>

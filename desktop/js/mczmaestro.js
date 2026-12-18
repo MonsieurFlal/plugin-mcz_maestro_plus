@@ -69,6 +69,14 @@ $('#bt_mczmaestroDumpModel').off('click.mczmaestro').on('click.mczmaestro', func
   })
 })
 
+$('#bt_mczmaestroDonate').off('click.mczmaestro keydown.mczmaestro').on('click.mczmaestro keydown.mczmaestro', function (event) {
+  if (event.type === 'keydown') {
+    if (event.key !== 'Enter' && event.key !== ' ') return
+    event.preventDefault()
+  }
+  window.open('https://paypal.me/runningflal/2', '_blank', 'noopener,noreferrer')
+})
+
 function addCmdToTable(_cmd) {
   if (!isset(_cmd)) {
     var _cmd = { configuration: {} }
